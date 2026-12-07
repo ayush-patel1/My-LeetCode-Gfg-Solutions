@@ -68,6 +68,7 @@ This repository includes my solution of various questions on LC and GFG.
 | [0493-reverse-pairs](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/0493-reverse-pairs) |
 | [0494-target-sum](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/0494-target-sum) |
 | [0503-next-greater-element-ii](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/0503-next-greater-element-ii) |
+| [0518-coin-change-ii](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/0518-coin-change-ii) |
 | [0523-continuous-subarray-sum](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/0523-continuous-subarray-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0542-01-matrix](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/0542-01-matrix) |
@@ -750,6 +751,7 @@ This repository includes my solution of various questions on LC and GFG.
 | [0473-matchsticks-to-square](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/0473-matchsticks-to-square) |
 | [0486-predict-the-winner](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/0486-predict-the-winner) |
 | [0494-target-sum](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/0494-target-sum) |
+| [0518-coin-change-ii](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/0518-coin-change-ii) |
 | [0542-01-matrix](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/0542-01-matrix) |
 | [0664-strange-printer](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/0664-strange-printer) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/0673-number-of-longest-increasing-subsequence) |
@@ -1261,10 +1263,12 @@ This repository includes my solution of various questions on LC and GFG.
 | ------- |
 | [0322-coin-change](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/0322-coin-change) |
 | [0494-target-sum](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/0494-target-sum) |
+| [0518-coin-change-ii](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/0518-coin-change-ii) |
 ## Complete Knapsack
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/0322-coin-change) |
+| [0518-coin-change-ii](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/0518-coin-change-ii) |
 ## 0-1 Knapsack
 |  |
 | ------- |
