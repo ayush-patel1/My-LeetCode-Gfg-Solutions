@@ -1,27 +1,26 @@
 class Solution {
 public:
-    vector<int> dp;
+    int solve(vector<int>& nums) {
+        int n = nums.size();
+        vector<int> dp(n, 0);
+        dp[0] = nums[0];
 
-    int solve(int idx, int n, vector<int>& nums) {
-        if (idx >= n) return 0;
-        if (dp[idx] != -1) return dp[idx];
+        for(int i = 1; i < n; i++) {
+            int op1 = nums[i];
+            if(i - 2 >= 0) op1 += dp[i - 2];
 
-        int take = nums[idx] + solve(idx + 2, n, nums);
-        int notTake = solve(idx + 1, n, nums);
-
-        return dp[idx] = max(take, notTake);
+            int op2 = dp[i - 1];
+            dp[i] = max(op1, op2);
+        }
+        return dp[n - 1];
     }
 
     int rob(vector<int>& nums) {
-        int n = nums.size();
-        if (n == 1) return nums[0];
+        if(nums.size() == 1) return nums[0];
 
-        dp.assign(n, -1);
-        int op1 = solve(0, n - 1, nums);
+        vector<int> a(nums.begin(), nums.end() - 1);
+        vector<int> b(nums.begin() + 1, nums.end());
 
-        dp.assign(n, -1);
-        int op2 = solve(1, n, nums);
-
-        return max(op1, op2);
+        return max(solve(a), solve(b));
     }
 };
