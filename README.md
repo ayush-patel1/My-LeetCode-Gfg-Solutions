@@ -134,6 +134,7 @@ This repository includes my solution of various questions on LC and GFG.
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
 | [1895-largest-magic-square](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/1895-largest-magic-square) |
 | [1898-maximum-number-of-removable-characters](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/1898-maximum-number-of-removable-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/1970-last-day-where-you-can-still-cross) |
 | [1975-maximum-matrix-sum](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/1975-maximum-matrix-sum) |
 | [1980-find-unique-binary-string](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/1980-find-unique-binary-string) |
@@ -556,6 +557,7 @@ This repository includes my solution of various questions on LC and GFG.
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1898-maximum-number-of-removable-characters](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/1898-maximum-number-of-removable-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1980-find-unique-binary-string](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/1980-find-unique-binary-string) |
 | [2059-unique-length-3-palindromic-subsequences](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/2059-unique-length-3-palindromic-subsequences) |
 | [2075-decode-the-slanted-ciphertext](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/2075-decode-the-slanted-ciphertext) |
@@ -1124,6 +1126,7 @@ This repository includes my solution of various questions on LC and GFG.
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [1898-maximum-number-of-removable-characters](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/1898-maximum-number-of-removable-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3643-flip-square-submatrix-vertically](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/3643-flip-square-submatrix-vertically) |
