@@ -452,6 +452,7 @@ This repository includes my solution of various questions on LC and GFG.
 | [0070-climbing-stairs](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/0368-largest-divisible-subset) |
 | [0396-rotate-function](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/0396-rotate-function) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -998,6 +999,7 @@ This repository includes my solution of various questions on LC and GFG.
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/0319-bulb-switcher) |
 | [3577-count-the-number-of-computer-unlocking-permutations](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/3577-count-the-number-of-computer-unlocking-permutations) |
 | [4062-transform-array-using-pair-operations](https://github.com/ayush-patel1/My-LeetCode-Gfg-Solutions/tree/master/4062-transform-array-using-pair-operations) |
 ## Combinatorics
